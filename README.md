@@ -12,4 +12,4 @@
 ## 프로젝트
 | 프&#8288;로&#8288;젝&#8288;트&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 내용 | 기술 |
 |:---|:---|:---|
-|[10-minute-study](https://github.com/deokbae-cinephile/10-minute-study) | 다양한 분야의 부족한 시사 상식을 채워주는 교육 서비스 | Next.js, TypeScript, vanilla-extract |
+|[wms](https://github.com/deokbae-cinephile/wms) | 실시간 창고 관리 시스템 | Next.js, TypeScript, vanilla-extract |
