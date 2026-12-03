@@ -13,5 +13,5 @@
 | 프&#8288;로&#8288;젝&#8288; | 내용 | 기술 |
 |:---|:---|:---|
 |[wms](https://github.com/deokbae-cinephile/wms) | 실시간 창고 관리 시스템 | Next.js, TypeScript, Tailwind CSS |
-|준비 중 | - | Next.js, vanilla-extract, react-hook-form, storybook |
-|준비 중 | - | Vue.js, Sass, yarn, swiper |
+|준비 중 | - | Next.js, vanilla-extract, react-hook-form, storybook, mobx |
+|준비 중 | - | Vue.js, Sass, yarn, swiper, pinia |
