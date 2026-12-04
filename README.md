@@ -12,6 +12,6 @@
 ## 프로젝트
 | 프&#8288;로&#8288;젝&#8288; | 내용 | 기술 |
 |:---|:---|:---|
-|[wms](https://github.com/deokbae-cinephile/wms) | 실시간 창고 관리 시스템 | Next.js, Tailwind CSS, GSAP |
+|[ColdChainWMS]([https://github.com/deokbae-cinephile/wms](https://github.com/deokbae-cinephile/ColdChainWMS)) | 실시간 창고 관리 시스템 | Next.js, Tailwind CSS, GSAP |
 |준비 중 | - | Next.js, vanilla-extract, MobX, Storybook |
 |준비 중 | - | Vue.js, Sass, Swiper, Pinia, Yarn |
