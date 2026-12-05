@@ -14,4 +14,4 @@
 |:---|:---|:---|
 | [ColdChainWMS](https://github.com/deokbae-cinephile/ColdChainWMS) | 실시간 콜드 체인 창고 관리 시스템 | Next.js, Tailwind CSS, GSAP |
 | [WitStore](https://github.com/deokbae-cinephile/WitStore) | 이색 제품 온라인 스토어·어드민 모노레포 | Next.js, vanilla-extract, MobX, TanStack, Storybook |
-| [DotCat](https://github.com/deokbae-cinephile/DotCat) | 도트 그래픽 고양이 키우기 웹 게임 | Vue.js, Sass, Swiper, Pinia, Yarn |
+| - | - | Vue.js, Sass, Swiper, Pinia, Yarn |
