@@ -13,5 +13,5 @@
 | 프&#8288;로&#8288;젝&#8288; | 내용 | 기술 |
 |:---|:---|:---|
 | [ColdChainWMS](https://github.com/deokbae-cinephile/ColdChainWMS) | 실시간 콜드 체인 창고 관리 시스템 | Next.js, Tailwind CSS, GSAP |
-| [WitStore](https://github.com/deokbae-cinephile/WitStore) | 이색 제품 온라인 스토어·어드민 모노레포 | Next.js, vanilla-extract, MobX |
+| [WeirdStore](https://github.com/deokbae-cinephile/WeirdStore) | 이색 제품 온라인 스토어·어드민 모노레포 | Next.js, vanilla-extract, MobX |
 | [CineHouse](https://github.com/deokbae-cinephile/CineHouse) | 옛 비디오 대여점 스타일의 영화 전문 OTT 서비스 | Vue.js, Sass, Pinia |
